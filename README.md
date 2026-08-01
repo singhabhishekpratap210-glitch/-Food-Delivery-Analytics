@@ -42,7 +42,7 @@ To make the insights more interactive and visually compelling, I designed a **Po
 
 ### 📸 Dashboard Preview
 
-![Dishcover Power BI Dashboard](dashboard/(https://github.com/user-attachments/assets/bc6a5669-bb38-458a-970d-324056c773bf)
+![Dishcover Power BI Dashboard](https://github.com/singhabhishekpratap210-glitch/-Food-Delivery-Analytics/blob/main/erd.png)
 )
 
 ### 🔍 Key Highlights:
