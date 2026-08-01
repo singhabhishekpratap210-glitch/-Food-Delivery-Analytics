@@ -42,7 +42,7 @@ To make the insights more interactive and visually compelling, I designed a **Po
 
 ### 📸 Dashboard Preview
 
-![Dishcover Power BI Dashboard](https://github.com/singhabhishekpratap210-glitch/-Food-Delivery-Analytics/blob/main/erd.png)
+![Dishcover Power BI Dashboard]
 )
 
 ### 🔍 Key Highlights:
@@ -85,7 +85,7 @@ The database includes the following tables:
 * `deliveries`: Delivery details of each order
 * `riders`: Rider details and signup info
 
-> You can view the ER Diagram [here](https://github.com/singhabhishekpratap210-glitch/-Food-Delivery-Analytics/blob/main/20%20Business%20Problems%20solution.sql)
+> You can view the ER Diagram [here](https://github.com/singhabhishekpratap210-glitch/-Food-Delivery-Analytics/blob/main/erd.png)
 
 ---
 
