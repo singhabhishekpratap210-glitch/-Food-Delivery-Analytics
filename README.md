@@ -85,7 +85,7 @@ The database includes the following tables:
 * `deliveries`: Delivery details of each order
 * `riders`: Rider details and signup info
 
-> You can view the ER Diagram [here](https://github.com/Garima-Khandelwal-1/Dishcover/blob/main/erd.png?raw=true)
+> You can view the ER Diagram [here](https://github.com/singhabhishekpratap210-glitch/-Food-Delivery-Analytics/blob/main/20%20Business%20Problems%20solution.sql)
 
 ---
 
@@ -121,7 +121,7 @@ The database includes the following tables:
 * ⭐ **Rider ratings based on delivery time**
 * 📈 **Monthly growth and seasonal demand patterns**
 
-> Want to see all 20 problems and solutions? [View the SQL file](https://github.com/Garima-Khandelwal-1/Dishcover/blob/main/20%20Business%20Problems%20solution.sql)
+> Want to see all 20 problems and solutions? [View the SQL file](https://github.com/singhabhishekpratap210-glitch/-Food-Delivery-Analytics/blob/main/20%20Business%20Problems%20solution.sql)
 
 ---
 
